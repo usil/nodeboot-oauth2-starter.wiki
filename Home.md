@@ -1,12 +1,5 @@
 # nodeboot-oauth2-starter
 
-## Coverage
-
-<img src="./badges/badge-branches.svg">
-<img src="./badges/badge-functions.svg">
-<img src="./badges/badge-lines.svg">
-<img src="./badges/badge-statements.svg">
-
 Add this library to any express project to secure your endpoints using a mysql database. The library will create
 
 ## Endpoint protection example
