@@ -2,6 +2,10 @@
 
 - [[Home]]
 
+## Usage
+
+- [[Usage]]
+
 ## Endpoints
 
 ### Management
