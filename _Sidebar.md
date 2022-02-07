@@ -1,10 +1,24 @@
-nodeboot-oauth2-starter
-=====================
+# nodeboot-oauth2-starter
 
 - [[Home]]
 
-### Endpoints
+## Endpoints
 
-#### Oauth2
+### Management
 
-- [[generateToken]]
+- [[CreateApplication]]
+- [[CreateApplicationPart]]
+- [[CreateClient]]
+- [[CreateOption]]
+- [[CreateRole]]
+- [[CreateUser]]
+- [[GetClient]]
+- [[GetClients]]
+- [[GetUser]]
+- [[GetUsers]]
+
+### Oauth2
+
+- [[GenerateToken]]
+- [[IntrospectToken]]
+- [[ValidateToken]]
