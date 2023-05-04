@@ -2,14 +2,17 @@
 
 - [[Home]]
 
-## Functional
+## Features
 
+### Database initialization
+
+#### Functional
 - [[Functional]]
 
-
-## Technical
+#### Technical
 
 - [[Technical]]
+
 
 
 ## Usage
