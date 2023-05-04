@@ -2,19 +2,6 @@
 
 - [[Home]]
 
-## Features
-
-### Database initialization
-
-#### Functional
-- [[Functional]]
-
-#### Technical
-
-- [[Technical]]
-
-
-
 ## Usage
 
 - [[Usage]]
@@ -65,3 +52,13 @@
 - [[GenerateToken]]
 - [[IntrospectToken]]
 - [[ValidateToken]]
+
+## Features
+
+### Database initialization
+
+#### Functional
+- [[Functional]]
+
+#### Technical
+- [[Technical]]
