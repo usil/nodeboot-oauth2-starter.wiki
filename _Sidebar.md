@@ -2,6 +2,16 @@
 
 - [[Home]]
 
+## Functional
+
+- [[Functional]]
+
+
+## Technical
+
+- [[Technical]]
+
+
 ## Usage
 
 - [[Usage]]
