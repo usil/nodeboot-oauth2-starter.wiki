@@ -2,9 +2,9 @@
 
 Generates the token
 
-**Base Url** : `http://your-app-base-url.com`
+**Base Url** : `{{eventhos-api-base-url}}`
 
-**Endpoint** : `/auth/token/`
+**Endpoint** : `/auth/token`
 
 **Method** : `POST`
 
@@ -14,20 +14,19 @@ Generates the token
 
 ## Request
 
-**type: query**
-
-```json
-{
-  "grant_type": "client_credentials",
-  "client_id": 1,
-  "client_secret": "secret"
-}
-```
-
 **type: body**
 
 ```json
 {
+  "grant_type": "client_credentials",
+  "client_id": "abcdefefg::usil.app",
+  "client_secret": "*******"
+}
+```
+
+```json
+{
+  "grant_type": "password",
   "username": "someUsername",
   "password": "userPassword"
 }
@@ -37,20 +36,19 @@ Generates the token
 
 | key           | value              | description                                               |
 | ------------- | ------------------ | --------------------------------------------------------- |
-| grant_type    | client_credentials | Send client_credentials for a client password for an user |
-| client_id     | 1                  | The client id                                             |
-| client_secret | secret             | The client secret                                         |
-| username      | someUsername       | The user username                                         |
-| password      | userPassword       | The user password                                         |
+| grant_type    | client_credentials | Send **client_credentials** or **password** according to your needs |
+| client_id     | 1                  | The client id | 
+| client_secret | secret             | The client secret |
 
 ## Response
 
+
 ```json
 {
-  "code": 200001,
-  "message": "Token generated for client 1",
+  "code": 200000,
+  "message": "Token generated for client *****",
   "content": {
-    "jwt_token": "token",
+    "jwt_token": "******",
     "name": "Subject name",
     "description": "Subject description",
     "client_id": 1,
@@ -64,7 +62,7 @@ Generates the token
 
 | key         | value                        | description                                                   |
 | ----------- | ---------------------------- | ------------------------------------------------------------- |
-| code        | 200001                       | result code                                                   |
+| code        | 200000                       | success. http **status** will be **201**|
 | message     | Token generated for client 1 | result message                                                |
 | content     | Object                       | The response of the client or user generated token            |
 | jwt_token   | token                        | The generated token                                           |
@@ -78,12 +76,10 @@ Generates the token
 
 **Response codes**
 
-- If response is success, http **status** will be **201** and **code** in body will be **200001**
 
 | code   | description                              |
 | ------ | ---------------------------------------- |
-| 500000 | Not categorized error                    |
 | 400001 | Incorrect client secret or user password |
 | 400011 | Client can not generate short live token |
 | 400004 | Client or user not found                 |
-| 200001 | option was created                       |
+| 500000 | Not categorized error                    |
