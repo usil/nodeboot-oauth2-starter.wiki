@@ -49,7 +49,8 @@
 
 ### Oauth2
 
-- [[GenerateToken]]
+- [Client credentials grant](./generateToken_client_credential)
+- [Password grant](./generateToken_password)
 - [[IntrospectToken]]
 - [[ValidateToken]]
 
