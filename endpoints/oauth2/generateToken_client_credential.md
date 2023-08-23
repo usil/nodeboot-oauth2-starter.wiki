@@ -33,8 +33,8 @@ client_id=*********&client_secret=*******&grant_type=client_credentials
 | key           | value              | description                                               |
 | ------------- | ------------------ | --------------------------------------------------------- |
 | grant_type    | client_credentials | Send **client_credentials** according to your needs |
-| client_id     | 1                  | The client id | 
-| client_secret | secret             | The client secret |
+| client_id     | ****** | The client id | 
+| client_secret | ****** | The client secret |
 
 This request is similar to the oauth2 spec:
 
